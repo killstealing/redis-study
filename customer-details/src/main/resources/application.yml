@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: customer-details
+  data:
+    redis:
+      host: 172.22.80.25
+      port: 6379
+      password: myredis
+      timeout: 2000ms
+      lettuce:
+        pool:
+          max-idle: 8
+          max-active: 8
+          min-idle: 0
+
+user:
+  userName: Jim
+  password: 123456
+
